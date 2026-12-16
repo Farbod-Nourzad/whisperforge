@@ -1,0 +1,10 @@
+# generated build output - rebuild from source
+build/
+build_*/
+__pycache__/
+.pytest_cache/
+*.o
+*.exe
+*.dll
+*.elf
+*.bin
